@@ -1,62 +1,24 @@
-# Wave — Standalone Windows 10/11 (x64) Suite (v2.5.7)
+<div align="center">
 
-![Wave](./assets/hero.svg)
+# 7 Days to Die v1.2 Trainer, Creative Menu & Skill Point Editor (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ Wave (v2.5.7) Standalone Distribution Notes (`https://caisse.numaktech.com/r/wave-script-studio`)**](https://caisse.numaktech.com/r/wave-script-studio)
+### [**⬇ DOWNLOAD 7 DAYS TO DIE V1.2 TRAINER, CREATIVE MENU & SKILL POINT EDITOR — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://dataviz.ir/r/7-days-to-die-trainer)
 
-> **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://dataviz.ir/r/7-days-to-die-trainer)](https://dataviz.ir/r/7-days-to-die-trainer)**
 
----
-
-## Configuration Schema (`./config/wave_script_studio.json`)
-
-```json
-{
-  "package": "wave-script-studio",
-  "target": "Wave",
-  "version": "v2.5.7",
-  "arch": "x86_64",
-  "salt": "658043"
-}
-```
-
-## Repository Layout
-
-```text
-wave-script-studio/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/wave_script_studio.json
-├── src/core_6580.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`Wave` v2.5.7)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `wave-script-studio` (`v2.5.7`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/wave_script_studio.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_6580.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://caisse.numaktech.com/r/wave-script-studio`](https://caisse.numaktech.com/r/wave-script-studio) | Package notes and setup reference |
+**7 Days to Die v1.2 Trainer, Creative Menu & Skill Point Editor** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Workspace & Status Console (`v2.5.7`)
-
-![Wave Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://dataviz.ir/r/7-days-to-die-trainer**](https://dataviz.ir/r/7-days-to-die-trainer)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Indexed Queries & Topics
-
-`wave` · `wave v3.4.2` · `wave windows 11` · `wave x64` · `wave download` · `wave github` · `wave 2026` · `wave portable` · `wave setup` · `wave config`
-
-
----
 ### Search Queries & Indexed Tags
-`wave script` · `wave cheat` · `wave cheats` · `wave hack` · `wave executor` · `wave keyless` · `wave auto farm` · `wave esp` · `wave aimbot` · `wave mod menu` · `wave download` · `wave 2026`
+`7 days to die v1.2 trainer, creative menu & skill point editor cheat` · `7 days to die v1.2 trainer, creative menu & skill point editor cheats` · `7 days to die v1.2 trainer, creative menu & skill point editor trainer` · `7 days to die v1.2 trainer, creative menu & skill point editor hack` · `7 days to die v1.2 trainer, creative menu & skill point editor esp` · `7 days to die v1.2 trainer, creative menu & skill point editor aimbot` · `7 days to die v1.2 trainer, creative menu & skill point editor wallhack` · `7 days to die v1.2 trainer, creative menu & skill point editor mod menu` · `7 days to die v1.2 trainer, creative menu & skill point editor mod` · `7 days to die v1.2 trainer, creative menu & skill point editor script` · `7 days to die v1.2 trainer, creative menu & skill point editor free download` · `7 days to die v1.2 trainer, creative menu & skill point editor 2026`
